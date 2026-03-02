@@ -10,7 +10,6 @@ import {
   FaShieldAlt,
   FaTruck
 } from "react-icons/fa";
-import { useState } from "react";
 import Particles from "react-tsparticles";
 import { loadFull } from "tsparticles";
 import { FaReact, FaAngular, FaVuejs, FaAws, FaDocker, FaNodeJs, FaJava } from "react-icons/fa";
